@@ -1,6 +1,6 @@
 # Core data handling
 pandas==2.2.2
-numpy==1.26.4
+numpy==2.0.2
 
 # Machine learning
 scikit-learn==1.6.1
