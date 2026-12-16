@@ -12,7 +12,7 @@ st.set_page_config(
 )
 
 # Load trained model
-MODEL_PATH = Path(__file__).parent / "models" / "house_price_pipeline(5).pkl"
+MODEL_PATH = Path(__file__).parent / "models" / "house_price_pipeline (5).pkl"
 
 @st.cache_resource
 def load_model():
