@@ -1,5 +1,7 @@
 # House Price Prediction — End-to-End ML Pipeline
+## 🚀 Live Demo
 
+**Try the application:** [House Price Prediction App]https://housepriceprediction-ltzxhkvcrnkhtwdxqjmh4x.streamlit.app/
 An intermediate-level machine learning project demonstrating a complete regression workflow, from exploratory data analysis and preprocessing to model comparison, hyperparameter tuning, evaluation, and model explainability using SHAP.
 
 **Maintained by:** [Debaraj Patra](https://github.com/Debaraj-Patra)
